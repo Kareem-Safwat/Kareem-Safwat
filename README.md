@@ -10,7 +10,6 @@
       <br/>
       <a href="https://www.buymeacoffee.com/Kareem.Safwat"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a pizza&emoji=🍕&slug=Kareem.Safwat&button_colour=FF5F5F&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00" /></a>
     <br />
-    <br />
 <img src="https://komarev.com/ghpvc/?username=Kareem-Safwat&style=flat-square&color=blue" alt=""/>
     <h1>
       hey there
@@ -20,26 +19,28 @@
 <div align="center">
   <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
 </div>
-
----
       
 ### :man_technologist: About Me :
-I am a Front-end Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Egypt.
-- :telescope: I am a high school student and contributing to frontend for building web applications.
+I'm a Cyber Security student and Front-end Developer from Egypt.
 
-- :seedling: Write codes and find errors.
+- 🎓 First-year Cyber Security student at CNU
+- 🔭 I build web applications with HTML, CSS and JavaScript
+- 🌱 Currently learning Python, and working with C++
+- ⚡ In my free time, I work on new projects and read tech articles
+- 📫 How to reach me:
 
-- :zap: In my free time, I try to make a new project and read tech articles.
-
-- :mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-Kareem-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/kareem-safwat/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kareem-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kareem-safwat/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat&logo=vercel&logoColor=white)](https://kareem-safwat-portfolio.vercel.app/)
 ---
 
 ### :hammer_and_wrench: Languages and Tools :
 <div align="center">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" alt="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" alt="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="50" alt="C++"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" alt="Git"/>
 </div>
 
 ---
